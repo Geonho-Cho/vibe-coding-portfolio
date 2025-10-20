@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(start index.html)",
+      "Bash(code --install-extension:*)",
+      "Bash(cat index.html)",
+      "Bash(specify init html-css-js-demo)",
+      "Bash(chcp 65001)",
+      "Bash(PYTHONIOENCODING=utf-8 specify init . --here --force)",
+      "Bash(PYTHONIOENCODING=utf-8 specify --help)",
+      "Bash(PYTHONIOENCODING=utf-8 specify init . --here --force --ai claude)",
+      "Bash(PYTHONIOENCODING=utf-8 specify check)",
+      "Bash(source ~/.bashrc)",
+      "Bash(python -c \"import sys; print(f''stdout: {sys.stdout.encoding}''); print(f''stdin: {sys.stdin.encoding}'')\")",
+      "Bash(rm:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
